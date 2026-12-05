@@ -1,0 +1,194 @@
+{
+ "png": "s.png",
+ "magic": "YNA1",
+ "width": 512,
+ "height": 90,
+ "bytes": 116554,
+ "clips": 34,
+ "groups": [
+  "alarm",
+  "buzz",
+  "choice",
+  "clue",
+  "lock",
+  "pick",
+  "pin",
+  "rec",
+  "start",
+  "tab"
+ ],
+ "f": {
+  "alarm_4": [
+   0,
+   5228
+  ],
+  "buzz_1": [
+   5228,
+   5228
+  ],
+  "buzz_2": [
+   10456,
+   5444
+  ],
+  "buzz_3": [
+   15900,
+   5228
+  ],
+  "buzz_4": [
+   21128,
+   5444
+  ],
+  "choice_1": [
+   26572,
+   1988
+  ],
+  "choice_2": [
+   28560,
+   1556
+  ],
+  "choice_3": [
+   30116,
+   2204
+  ],
+  "choice_4": [
+   32320,
+   2420
+  ],
+  "clue_4": [
+   34740,
+   7172
+  ],
+  "lock_1": [
+   41912,
+   3932
+  ],
+  "lock_2": [
+   45844,
+   3932
+  ],
+  "lock_3": [
+   49776,
+   3284
+  ],
+  "lock_4": [
+   53060,
+   3716
+  ],
+  "pick_1": [
+   56776,
+   3068
+  ],
+  "pick_2": [
+   59844,
+   2420
+  ],
+  "pick_3": [
+   62264,
+   2420
+  ],
+  "pick_4": [
+   64684,
+   3068
+  ],
+  "pin_1": [
+   67752,
+   2852
+  ],
+  "pin_2": [
+   70604,
+   2636
+  ],
+  "pin_3": [
+   73240,
+   2636
+  ],
+  "pin_4": [
+   75876,
+   2636
+  ],
+  "rec_1": [
+   78512,
+   5876
+  ],
+  "rec_2": [
+   84388,
+   5876
+  ],
+  "rec_3": [
+   90264,
+   5876
+  ],
+  "rec_4": [
+   96140,
+   5876
+  ],
+  "start_1": [
+   102016,
+   6524
+  ],
+  "start_2": [
+   108540,
+   7172
+  ],
+  "start_3": [
+   115712,
+   6308
+  ],
+  "start_4": [
+   122020,
+   6524
+  ],
+  "tab_1": [
+   128544,
+   2420
+  ],
+  "tab_2": [
+   130964,
+   1988
+  ],
+  "tab_3": [
+   132952,
+   1124
+  ],
+  "tab_4": [
+   134076,
+   2420
+  ]
+ },
+ "sha256": {
+  "alarm_4": "e541fcd44cac41300cfb3eda40e2921fcc25a2f402d41c57780ac424c8a6dae5",
+  "buzz_1": "2e1e65c8974a2c84ace27b7c3a13d8673f6b32d2f8c3b8034ed097c29eefc8c8",
+  "buzz_2": "02593b2ccceec829b12c3639977458668cf7943d2d7466a27c37f852bc264e68",
+  "buzz_3": "6510ab6505d5bf8192c6d617e7f0f97830bf689e0fda8ae6802c55b4a58265d9",
+  "buzz_4": "1537b64dac9a15092dcf3e9602608d07a5a52c77fad9c6caf3feb24c54732114",
+  "choice_1": "d75fbd8c47a362b3922ec1469e86cca09a206042a3f4ca1d52eea3fd20cbae30",
+  "choice_2": "e6d1abba54413102cae5e8ac987ccd37c5804142c5cdf520c72d5c74f93e6dc7",
+  "choice_3": "8c6dac29927555f4282a2df427f17fa17305c78bdb9d5a7f7470af35398496fe",
+  "choice_4": "0839ccfcb0c3c22203a22d09b91c767e4cb07a9c25855f7410c667816140a803",
+  "clue_4": "d8ed23cf807c9e907be64c2728f3c1931614d063e3dca932827db64364ab4a52",
+  "lock_1": "77a1a5e382df63964bece6f7db251d88558afa52cf6684b706ce9ded36359b6b",
+  "lock_2": "a827975ba54d85607b447e6fd53ea4ed99e87c13ad7bd19220c5253b73f107a2",
+  "lock_3": "8917af66a22a826228642ca847118cc89c37b0efafe1c49bb9b991ca2398a070",
+  "lock_4": "cf58701efc42acba697b0a41c2e679dfa1fe2d400e5bab02917f72d5007fb2f0",
+  "pick_1": "c0f6abb261a27cee33df646a78f517e6da53023da731a2ee491d7274d071dba3",
+  "pick_2": "ad711bd81f200b1acb8f4b64f0b2ff4d7776b13cd6e5eae29b3679efc1aa46e8",
+  "pick_3": "cb70174772f7677e586e5c99e114ce69ddcb5c380458acb2bb03083157f76fcc",
+  "pick_4": "8eebf45ce18aab2899af269aca0c448953d36d6484802fc3296b358042cbc400",
+  "pin_1": "420cae49a81e6e4ae43d821f6e549248183484a33b9cee582f0ed14cfa8e1e83",
+  "pin_2": "5b7c0d0c20c83394c5e2ec7e70c58a788f06bc0cfd85aa19f1bbd68e0013ce50",
+  "pin_3": "f819b956331ab68a2d477e4f5263e4590bc991c49701a7b2a96fed9304e5baca",
+  "pin_4": "8d71da54a05dafbc6cd6b273cef531971f0f0e4a9b0f9ae0986c9eead4570744",
+  "rec_1": "926a338b26c1b5e4368ad51302b6da04d589e544cfc5e4828b5c6f81da0baba2",
+  "rec_2": "f325158969d94f22b937c91cfc94f9e2c883609a90c29cd07e4a5262f26d11b5",
+  "rec_3": "f98ff6506a71de6435ca2d7b6cc76b065fdad756947e6740f4d5083e5252f983",
+  "rec_4": "968f92cac49b3ba4158b97acdf9ec850b87e17b80a493cb1387df0147f16a5ca",
+  "start_1": "629ce072a7f5eabb17db97fa21ffd5b8f7bfbe7fd8dbe2bb505f9759c74aa8e8",
+  "start_2": "468ad601908cd81e464d7dc9b2418bc66302f9748ed9c1c16ce65c69117062d1",
+  "start_3": "58b23da8f50695913f0ae508b72918c7a8a8c2019305fea267845dc13357d882",
+  "start_4": "bebf9d90ee9d8a1e0feaf30d3d68561a65bac9abfbd2052eed2c11717993e37e",
+  "tab_1": "6f3c5cd21e26d0cccbcafa594504e3d34a036a042a28abfeb811bc6c5f04b6a9",
+  "tab_2": "b1a92e31e32b335378bd89b87bb60b44f8b911278480033eff95c45617e0feb8",
+  "tab_3": "bef86f9b271ee5bcc5286c89a81a7a4ff828b8ed686323754c6a2b1828744167",
+  "tab_4": "ddff564b45b5d8bb8fac9bdc489456def79a8bb3d594f6cdf68bc844ff26badb"
+ }
+}
